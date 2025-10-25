@@ -1,0 +1,19 @@
+{
+    "name": "mani/twig-app",
+    "description": "Twig-test-app",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Mani\\TwigApp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "davidmaniibrahim",
+            "email": "ibrahimmanidavid@gmail.com"
+        }
+    ],
+    "require": {
+        "twig/twig": "^3.0"
+    }
+}
